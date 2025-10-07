@@ -1,0 +1,17 @@
+    
+    .wrapper {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;          
+      margin: 0;              
+    } 
+    
+    .texto-arriba {
+      position: absolute;
+      top: 600px;                    
+      color: black;          
+      text-align: center;
+      font-family: Arial, sans-serif;
+      font-size: 25px;          
+    }
